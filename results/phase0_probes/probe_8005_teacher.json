@@ -1,0 +1,48 @@
+{
+  "8005": {
+    "port": 8005,
+    "model": "Qwen/Qwen3-32B",
+    "elapsed_total_s": 1072.38,
+    "mini_bench_10x8": {
+      "pass@1_%": 67.5,
+      "pass@8_%": 80.0,
+      "r1_format_ok_%": 8.75,
+      "avg_tokens": 1150.2,
+      "throughput_tok_s": 94.8
+    },
+    "qualitative": {
+      "r1_speed": {
+        "text": "<think>\nOkay, let's see. The user is asking for the average speed of a train that travels two different distances in two different time periods. I need to remember how average speed is calculated. I think average speed is total distance divided by total time. Let me confirm that. Yes, average speed equals total distance over total time. So I need to find both the total distance the train traveled and the total time it took.\n\nFirst part: The train goes 120 km in 1.5 hours. Then the second part is 80 km in 30 minutes. Wait, the times are given in different units. The first is in hours, the second in minutes. I need to convert everything to the same unit, probably hours since the answer needs to be in km/h.\n\nSo 30 minutes is 0.5 hours. Right? Because 30 divided by 60 is 0.5. So the second part is 80 km in 0.5 hours.\n\nNow total distance is 120 km plus 80 km. That's straightforward. 120 + 80 equals 200 km. Total distance is 200 km.\n\nTotal time is 1.5 hours plus 0.5 hours. That adds up to 2 hours. Wait, 1.5 plus 0.5 is 2? Yes, because 1.5 + 0.5 equals 2.0 hours total.\n\nSo average speed is total distance (200 km) divided by total time (2 hours). 200 divided by 2 is 100. So the average speed is 100 km/h. Let me check if that makes sense. \n\nWait, the first part is 120 km in 1.5 hours. Let me calculate that speed: 120 / 1.5 = 80 km/h. Then the second part is 80 km in 0.5 hours, which is 160 km/h. So the train was going slower first, then faster. The average of 80 and 160 would be 120 if it was for the same time, but since the times are different, we can't just average the speeds. But since we did total distance over total time, 200 km / 2 h = 100 km/h, that should be correct. Yeah, that seems right. I don't think I made any mistakes here. The key was converting the 30 minutes to 0.5 hours and then adding up the distances and times correctly. So the answer is 100 km/h.\n</think>\n\nThe average speed is calculated by dividing the total distance traveled by the total time taken. \n\nFirst, convert all time units to hours:\n- 30 minutes = 0.5 hours.\n\nTotal distance:\n$$\n120 \\, \\text{km} + 80 \\, \\text{km} = 200 \\, \\text{km}\n$$\n\nTotal time:\n$$\n1.5 \\, \\text{hours} + 0.5 \\, \\text{hours} = 2.0 \\, \\text{hours}\n$$\n\nAverage speed:\n$$\n\\frac{200 \\, \\text{km}}{2.0 \\, \\text{hours}} = 100 \\, \\text{km/h}\n$$\n\n<answer> \\boxed{100} </answer>",
+        "tokens": 742,
+        "finish_reason": "stop",
+        "latency_s": 51.32,
+        "tok_per_s": 14.5,
+        "math_correct": true,
+        "r1_format_ok": false
+      },
+      "prob_sol_vieta": {
+        "text": "We are given that r and s are the roots of the quadratic equation x^2 - 7x + 9 = 0. We are to compute r^3 + s^3.\n\nWe can use the identity:\n\nr^3 + s^3 = (r + s)^3 - 3rs(r + s)\n\nFrom the quadratic equation, we can use Vieta's formulas to find the sum and product of the roots:\n\nr + s = 7\nrs = 9\n\nNow, substitute these values into the identity:\n\nr^3 + s^3 = (7)^3 - 3(9)(7)\nr^3 + s^3 = 343 - 189\nr^3 + s^3 = 154\n\nTherefore, the answer is 154.\n```python\n# Given quadratic equation x^2 - 7x + 9 = 0\n# Using Vieta's formulas:\n# r + s = 7\n# rs = 9\n\n# Using the identity r^3 + s^3 = (r + s)^3 - 3rs(r + s)\nr_plus_s = 7\nrs = 9\n\nr_cubed_plus_s_cubed = r_plus_s**3 - 3 * rs * r_plus_s\nprint(r_cubed_plus_s_cubed)\n```\n```output\n154\n``` The value of $ r^3 + s^3 $ is $\\boxed{154}$.",
+        "tokens": 320,
+        "finish_reason": "stop",
+        "latency_s": 22.12,
+        "tok_per_s": 14.5,
+        "math_correct": true,
+        "r1_format_ok": false
+      },
+      "zh_1shot_dpo": {
+        "text": "DPO（Direct Preference Optimization）通常比 PPO（Proximal Policy Optimization）更节省显存，核心原因在于其训练机制和计算图的复杂度不同。PPO 是一种基于强化学习的算法，需要维护策略网络和价值网络，并在训练过程中进行多次前向和反向传播，同时需要存储旧策略的参数用于计算重要性采样比（importance sampling ratio）。这会增加显存的占用，尤其是在处理大规模模型时，策略更新和价值估计的交互会带来额外的计算和存储开销。\n\n相比之下，DPO 将偏好数据直接建模为一个分类问题，通过优化策略使其更倾向于生成受偏好数据支持的输出。DPO 不需要显式维护旧策略或进行重要性采样，因此其计算图相对简单，训练时的显存占用更低。此外，DPO 通常采用更直接的损失函数（如交叉熵损失），避免了 PPO 中复杂的策略梯度估计和约束优化过程，从而减少了显存需求。\n\n总结来说",
+        "tokens": 220,
+        "finish_reason": "length",
+        "latency_s": 14.96,
+        "tok_per_s": 14.7
+      },
+      "code_lis": {
+        "text": "# Initialize an empty list to keep track of the smallest tail of all increasing subsequences with different lengths.\n    tails = []\n    for num in nums:\n        # Find the index where the current number can be inserted to maintain the increasing order.\n        index = bisect.bisect_left(tails, num)\n        # If the number is larger than all elements in tails, append it.\n        if index == len(tails):\n            tails.append(num)\n        # Otherwise, replace the element at the found index with the current number.\n        else:\n            tails[index] = num\n    # The length of tails is the length of the longest increasing subsequence.\n    return len(tails)\n\n# Example usage:\nnums = [10, 9, 2, 5, 3, 7, 101, 18]\nprint(longest_increasing_subsequence(nums))  # Output: 4 (The LIS is [2, 3,",
+        "tokens": 200,
+        "finish_reason": "length",
+        "latency_s": 13.7,
+        "tok_per_s": 14.6
+      }
+    }
+  }
+}

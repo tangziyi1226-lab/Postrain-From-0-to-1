@@ -1,0 +1,140 @@
+{
+  "8001": {
+    "port": 8001,
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "elapsed_total_s": 69.17,
+    "mini_bench_10x8": {
+      "pass@1_%": 25.0,
+      "pass@8_%": 80.0,
+      "r1_format_ok_%": 0.0,
+      "avg_tokens": 439.6,
+      "throughput_tok_s": 687.4
+    },
+    "qualitative": {
+      "r1_speed": {
+        "text": "<think> reasoning process here .waitKey: ibraries, and the final answer is \\boxed{100} km/h.",
+        "tokens": 25,
+        "finish_reason": "stop",
+        "latency_s": 0.93,
+        "tok_per_s": 27.0,
+        "math_correct": true,
+        "r1_format_ok": false
+      },
+      "prob_sol_vieta": {
+        "text": "To solve this problem, we can use the fact that the sum and product of the roots of a quadratic equation ax^2 + bx + c = 0 are given by -b/a and c/a, respectively. In this case, the sum of the roots r and s is 7 and the product is 9.\n\nWe can use the identity r^3 + s^3 = (r + s)(r^2 - rs + s^2) to find the value of r^3 + s^3. We know that r + s = 7 and rs = 9, so we can substitute these values into the identity:\n\nr^3 + s^3 = (7)(r^2 - 9 + s^2)\n\nNow, we can use the identity r^2 + s^2 = (r + s)^2 - 2rs to find the value of r^2 + s^2:\n\nr^2 + s^2 = (7)^2 - 2(9) = 49 - 18 = 31\n\nSubstituting this value back into the equation for r^3 + s^3, we get:\n\nr^3 + s^3 = (7)(31 - 9) = (7)(22) = 154\n\nTherefore, the value of r^3 + s^3 is 154.",
+        "tokens": 293,
+        "finish_reason": "stop",
+        "latency_s": 9.82,
+        "tok_per_s": 29.8,
+        "math_correct": false,
+        "r1_format_ok": false
+      },
+      "zh_1shot_dpo": {
+        "text": "DPO 通常比 PPO 更节省显存，因为 DPO 在训练过程中使用了更少的参数。具体来说，DPO 使用了更少的梯度更新次数，从而减少了显存的占用。此外，DPO 的训练过程更加高效，因为它避免了 PPO 中的一些复杂操作，如策略评估和奖励模型的更新。这些因素共同导致了 DPO 在显存使用上的优势。",
+        "tokens": 91,
+        "finish_reason": "stop",
+        "latency_s": 3.08,
+        "tok_per_s": 29.6
+      },
+      "code_lis": {
+        "text": "if not nums:\n        return 0\n\n    # Initialize a list to store the smallest tail of all increasing subsequences with different lengths\n    tails = []\n    for num in nums:\n        # Use binary search to find the insertion point of the current number in the tails list\n        index = bisect.bisect_left(tails, num)\n        # If the number is larger than all tails, append it, otherwise replace the first larger number\n        if index == len(tails):\n            tails.append(num)\n        else:\n            tails[index] = num\n    return len(tails)\n\n# Example usage:",
+        "tokens": 130,
+        "finish_reason": "stop",
+        "latency_s": 4.18,
+        "tok_per_s": 31.1
+      }
+    }
+  },
+  "8002": {
+    "port": 8002,
+    "model": "Qwen/Qwen3-8B-Base",
+    "elapsed_total_s": 95.6,
+    "mini_bench_10x8": {
+      "pass@1_%": 7.5,
+      "pass@8_%": 40.0,
+      "r1_format_ok_%": 0.0,
+      "avg_tokens": 233.8,
+      "throughput_tok_s": 300.2
+    },
+    "qualitative": {
+      "r1_speed": {
+        "text": "<think> To find the average speed, we need to find the total distance traveled and the total time taken.\n\nFirst, let's convert the time for the second part of the journey to hours: 30 minutes = 0.5 hours.\n\nNow, let's find the total distance traveled:\n120 km + 80 km = 200 km\n\nNext, let's find the total time taken:\n1.5 hours + 0.5 hours = 2 hours\n\nNow, we can find the average speed by dividing the total distance by the total time:\nAverage speed = Total distance / Total time\nAverage speed = 200 km / 2 hours\nAverage speed = 100 km/h\n\n<answer>100 km/h</answer>",
+        "tokens": 160,
+        "finish_reason": "stop",
+        "latency_s": 6.48,
+        "tok_per_s": 24.7,
+        "math_correct": false,
+        "r1_format_ok": false
+      },
+      "prob_sol_vieta": {
+        "text": "We can use the identity r^3 + s^3 = (r + s)^3 - 3rs(r + s) to compute r^3 + s^3. By Vieta's formulas, we know that r + s = 7 and rs = 9. Substituting these values into the identity, we get r^3 + s^3 = 7^3 - 3(9)(7) = 343 - 189 = 154. Therefore, the final value is \\boxed{154}.\nThe problem is asking us to compute the value of r^3 + s^3, where r and s are the roots of the quadratic equation x^2 - 7x + 9 = 0. To do this, we can use the identity r^3 + s^3 = (r + s)^3 - 3rs(r + s). This identity is derived from the fact that (r + s)^3 = r^3 + 3r^2s + 3rs^2 + s^3, and we can rearrange this equation to get r^3 + s^3 = (r + s)^3 - 3r^2s - 3rs^2. We can then factor out rs from the last two terms to get r^3 + s^3 = (r + s)^3 - 3rs(r + s). Now, we can use Vieta's formulas to find the values of r + s and rs. Vieta's formulas state that for a quadratic equation of the form ax^2 + bx + c = 0, the sum of the roots is -b/a and the product of the roots is c/a. In this case, a = 1, b = -7, and c = 9, so",
+        "tokens": 384,
+        "finish_reason": "length",
+        "latency_s": 15.29,
+        "tok_per_s": 25.1,
+        "math_correct": true,
+        "r1_format_ok": false
+      },
+      "zh_1shot_dpo": {
+        "text": "DPO（Direct Preference Optimization）和 PPO（Proximal Policy Optimization）是两种不同的强化学习算法，它们在训练过程中对显存的使用有所不同。DPO 通常比 PPO 更节省显存，主要原因如下：\n\n1. **目标函数的差异**：DPO 直接优化偏好数据，其目标函数通常较为简单，不需要存储和计算复杂的策略梯度。而 PPO 需要计算策略梯度和优势函数，这些计算会占用更多的显存。\n\n2. **策略更新方式**：DPO 通过直接优化偏好数据来更新策略，不需要存储和计算策略的旧版本。而 PPO 需要存储旧策略的参数，并在每次更新时计算策略的 KL 散度，这会增加显存的使用。\n\n3. **数据存储需求**：DPO 只需要存储偏好数据，而 PPO 需要存储更多的数据，包括策略的旧版本、优势函数等，这些都会增加显存的使用。\n\n综上所述，D",
+        "tokens": 220,
+        "finish_reason": "length",
+        "latency_s": 8.7,
+        "tok_per_s": 25.3
+      },
+      "code_lis": {
+        "text": "if not nums:\n        return 0\n    tails = [nums[0]]\n    for num in nums[1:]:\n        if num > tails[-1]:\n            tails.append(num)\n        else:\n            idx = bisect.bisect_left(tails, num)\n            tails[idx] = num\n    return len(tails)",
+        "tokens": 70,
+        "finish_reason": "stop",
+        "latency_s": 2.83,
+        "tok_per_s": 24.7
+      }
+    }
+  },
+  "8003": {
+    "port": 8003,
+    "model": "Qwen/Qwen2.5-7B",
+    "elapsed_total_s": 44.93,
+    "mini_bench_10x8": {
+      "pass@1_%": 70.0,
+      "pass@8_%": 100.0,
+      "r1_format_ok_%": 91.25,
+      "avg_tokens": 241.9,
+      "throughput_tok_s": 752.8
+    },
+    "qualitative": {
+      "r1_speed": {
+        "text": "<think> To find the average speed, we need to calculate the total distance traveled and the total time taken. The train travels 120 km in 1.5 hours and 80 km in 30 minutes. First, we need to convert the time to hours. 30 minutes is equal to 0.5 hours. So, the total distance traveled is 120 km + 80 km = 200 km. The total time taken is 1.5 hours + 0.5 hours = 2 hours. Now, we can calculate the average speed by dividing the total distance by the total time: 200 km / 2 hours = 100 km/h. </think> <answer> The average speed of the train is \\boxed{100} km/h. </answer>",
+        "tokens": 175,
+        "finish_reason": "stop",
+        "latency_s": 7.2,
+        "tok_per_s": 24.3,
+        "math_correct": true,
+        "r1_format_ok": true
+      },
+      "prob_sol_vieta": {
+        "text": "We can use the fact that r + s = 7 and rs = 9 to compute r^3 + s^3. We have r^3 + s^3 = (r + s)(r^2 - rs + s^2) = (r + s)((r + s)^2 - 3rs) = 7(49 - 27) = 7(22) = 154. Therefore, r^3 + s^3 = \\boxed{154}.The answer is: 154",
+        "tokens": 118,
+        "finish_reason": "stop",
+        "latency_s": 4.77,
+        "tok_per_s": 24.7,
+        "math_correct": true,
+        "r1_format_ok": false
+      },
+      "zh_1shot_dpo": {
+        "text": "在大模型后训练中，DPO 通常比 PPO 更节省显存，核心原因在于 DPO 的训练方式。DPO 通过在每个时间步上计算当前策略和目标策略之间的 KL 散度来更新策略，而 PPO 则是通过计算当前策略和目标策略之间的 KL 散度来更新策略。由于 DPO 只在每个时间步上计算 KL 散度，因此它只需要存储当前策略和目标策略的参数，而不需要存储整个策略的参数，因此 DPO 的显存占用更少。",
+        "tokens": 122,
+        "finish_reason": "stop",
+        "latency_s": 4.93,
+        "tok_per_s": 24.7
+      },
+      "code_lis": {
+        "text": "tails = []\n    for num in nums:\n        index = bisect.bisect_left(tails, num)\n        if index == len(tails):\n            tails.append(num)\n        else:\n            tails[index] = num\n    return len(tails)",
+        "tokens": 55,
+        "finish_reason": "stop",
+        "latency_s": 2.32,
+        "tok_per_s": 23.7
+      }
+    }
+  }
+}

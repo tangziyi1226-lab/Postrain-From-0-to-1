@@ -1,0 +1,48 @@
+{
+  "8004": {
+    "port": 8004,
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "elapsed_total_s": 218.65,
+    "mini_bench_10x8": {
+      "pass@1_%": 16.25,
+      "pass@8_%": 80.0,
+      "r1_format_ok_%": 0.0,
+      "avg_tokens": 281.4,
+      "throughput_tok_s": 152.5
+    },
+    "qualitative": {
+      "r1_speed": {
+        "text": "<think> To find the average speed, we need to find the total distance traveled and the total time taken. The total distance is 120 km + 80 km = 200 km. The total time is 1.5 hours + 0.5 hours = 2 hours. Now, we can find the average speed by dividing the total distance by the total time: 200 km / 2 hours = 100 km/h. <Vec\n<answer> 100 </answer>",
+        "tokens": 109,
+        "finish_reason": "stop",
+        "latency_s": 11.0,
+        "tok_per_s": 9.9,
+        "math_correct": false,
+        "r1_format_ok": false
+      },
+      "prob_sol_vieta": {
+        "text": "The roots of the quadratic equation x^2 - 7x + 9 = 0 are r and s. We need to find the value of r^3 + s^3. We can use the identity r^3 + s^3 = (r + s)(r^2 - rs + s^2). From Vieta's formulas, we know that r + s = 7 and rs = 9. We can also use the identity r^2 + s^2 = (r + s)^2 - 2rs to find r^2 + s^2. Substituting the values, we get r^2 + s^2 = 7^2 - 2*9 = 49 - 18 = 31. Now we can substitute the values of r + s, rs, and r^2 + s^2 into the identity r^3 + s^3 = (r + s)(r^2 - rs + s^2) to get r^3 + s^3 = 7(31 - 9) = 7*22 = 154. Therefore, the value of r^3 + s^3 is 154.",
+        "tokens": 257,
+        "finish_reason": "stop",
+        "latency_s": 23.27,
+        "tok_per_s": 11.0,
+        "math_correct": false,
+        "r1_format_ok": false
+      },
+      "zh_1shot_dpo": {
+        "text": "DPO 通常比 PPO 更节省显存，因为 DPO 只需要计算损失函数，而 PPO 需要计算策略梯度和价值函数。在计算损失函数时，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数，而 PPO 需要计算两个损失函数。因此，DPO 只需要计算一个损失函数",
+        "tokens": 220,
+        "finish_reason": "length",
+        "latency_s": 19.87,
+        "tok_per_s": 11.1
+      },
+      "code_lis": {
+        "text": "if not nums:\n        return 0\n\n    # Initialize the list to store the smallest tail of all increasing subsequences\n    # with length i+1 in tails[i].\n    tails = []\n\n    for num in nums:\n        # Use binary search to find the insertion point of the current number\n        # in the tails list to maintain the increasing order.\n        index = bisect.bisect_left(tails, num)\n        \n        # If the number is larger than all tails, append it, increasing the length of the longest subsequence.\n        if index == len(tails):\n            tails.append(num)\n        # Otherwise, replace the existing tail with this number, which may lead to a longer increasing subsequence later.\n        else:\n            tails[index] = num\n\n    # The length of tails is the length of the longest increasing subsequence.\n    return len(tails)\n\n# Example usage:",
+        "tokens": 188,
+        "finish_reason": "stop",
+        "latency_s": 16.9,
+        "tok_per_s": 11.1
+      }
+    }
+  }
+}
