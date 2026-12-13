@@ -94,8 +94,9 @@ posttrain-compass/
 │       └── minimal_fsdp_vllm_loop.py    # 单机 8xH100 (4 FSDP2 + 4 vLLM) 极简训推分离主循环
 ├── eval/
 │   ├── run_eval.py                      # 统一评测器（自动计算无偏 Pass@1/8/16 并写入排行榜）
+│   ├── serve_models.sh                  # 单卡 80GB 同时部署三基座 / 切换 30B MoE 与 32B Teacher 脚本
 │   └── sample_rollouts.jsonl            # 开箱即用的示例采样结果
-├── docs/                                # 算法全景速查表、六大翻车复现实验手册、5 周推进路线图
+├── docs/                                # 实操部署笔记、算法全景速查表、六大翻车实验手册、推进路线图
 ├── results/leaderboard.md               # 控制变量实验总榜
 └── tests/                               # 验证器与全部 PyTorch 目标函数梯度/性质单元测试
 ```
@@ -150,6 +151,7 @@ bash tracks/05_on_policy_distillation/run.sh opd --dry-run
 ---
 
 ## 核心深度阅读文档
+- [Phase-0 实操笔记：单卡 A100-80GB 部署五大开源基座与采样排坑记录](docs/00_base_model_deployment_notes.md)
 - [算法公式与代码旋钮全景表](docs/01_algorithm_cheatsheet.md)
 - [六大经典翻车现场（Failure Modes）消融实验指南](docs/02_failure_modes_cookbook.md)
 - [5 周开源节奏与实验排期路线图](docs/03_roadmap_and_publishing_guide.md)
