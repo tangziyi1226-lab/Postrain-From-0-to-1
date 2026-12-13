@@ -1,0 +1,14 @@
+# Tier 3 (32xA100 Multi-Node MoE Arena): Demonstrates why GSPO / CISPO beat token-level GRPO on MoE!
+model_name_or_path: Qwen/Qwen3-30B-A3B-Base
+architecture: moe
+total_params_billion: 30.5
+active_params_billion: 3.3
+native_context_length: 32768
+dtype: bfloat16
+attn_implementation: flash_attention_2
+recommended_hardware: 32xA100-80GB (4 nodes x 8 GPUs via Ray + verl)
+default_tp_size_rollout: 4
+default_fsdp_sharding: HYBRID_SHARD
+activation_checkpointing: true
+default_lr:
+  rlvr: 1.0e-6

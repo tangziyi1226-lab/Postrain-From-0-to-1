@@ -1,0 +1,51 @@
+# Single Source of Truth for Controlled Post-Training Comparisons
+project_name: posttrain-compass
+primary_base_model: Qwen/Qwen3-8B-Base
+dev_base_model: Qwen/Qwen3-1.7B-Base
+
+datasets:
+  sanity_rlvr: Jiayi-Pan/Countdown-Tasks-3to4
+  sft_distill: open-thoughts/OpenThoughts-114k
+  preference: argilla/ultrafeedback-binarized-preferences-cleaned
+  math_rlvr: BytedTsinghua-SIA/DAPO-Math-17k
+
+eval_suite:
+  reasoning:
+    - name: GSM8K
+      n_samples: 8
+      temperature: 0.6
+    - name: MATH-500
+      n_samples: 16
+      temperature: 0.6
+    - name: AIME-2024
+      n_samples: 32
+      temperature: 0.6
+  alignment_and_forgetting:
+    - name: IFEval
+      n_samples: 1
+      temperature: 0.0
+
+tracks:
+  01_sft_and_rft:
+    - sft_packed
+    - rft_best_of_8
+    - off_policy_cot_distill
+  02_preference_alignment:
+    - offline_dpo
+    - offline_ipo
+    - offline_simpo
+    - offline_orpo
+    - online_iterative_dpo
+  03_classic_rlhf_ppo_rloo:
+    - ppo_gae
+    - rloo
+    - reinforce_pp
+  04_frontier_rlvr:
+    - grpo
+    - dr_grpo
+    - dapo
+    - gspo
+    - cispo
+  05_on_policy_distillation:
+    - opd_reverse_kl          # Teacher: Qwen/Qwen3-32B
+    - opd_plus_rlvr_hybrid    # Dense Teacher KL + Sparse Verifier Reward

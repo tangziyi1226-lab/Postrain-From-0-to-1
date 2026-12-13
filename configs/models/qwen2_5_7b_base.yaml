@@ -1,0 +1,15 @@
+# Paper Reproduction Anchor: Direct apple-to-apple comparison with DAPO / Dr.GRPO / SimpleRL-Zoo
+model_name_or_path: Qwen/Qwen2.5-7B
+architecture: dense
+params_billion: 7.6
+native_context_length: 32768
+dtype: bfloat16
+attn_implementation: flash_attention_2
+recommended_hardware: 8xH100-80GB
+default_tp_size_rollout: 2
+default_fsdp_sharding: FULL_SHARD
+activation_checkpointing: true
+default_lr:
+  sft: 1.0e-5
+  dpo: 5.0e-7
+  rlvr: 1.0e-6

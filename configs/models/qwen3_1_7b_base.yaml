@@ -1,0 +1,15 @@
+# Tier 1: Fast Iteration & Hyperparameter Sweep Model (~10-20 mins / run on 8xH100)
+model_name_or_path: Qwen/Qwen3-1.7B-Base
+architecture: dense
+params_billion: 1.7
+native_context_length: 32768
+dtype: bfloat16
+attn_implementation: flash_attention_2
+recommended_hardware: 8xH100-80GB (4 Learner + 4 vLLM Rollout)
+default_tp_size_rollout: 1
+default_fsdp_sharding: FULL_SHARD
+default_lr:
+  sft: 2.0e-5
+  dpo: 5.0e-7
+  rlvr: 1.5e-6
+  opd: 2.0e-6
