@@ -153,7 +153,7 @@ bash tracks/05_on_policy_distillation/run.sh opd --dry-run
 ---
 
 ## 核心深度阅读文档
-- [Phase-0 实验报告：单卡 A100-80GB 五大模型部署、显存/耗时账本与并行评测分析](docs/00_base_model_deployment_notes.md)
+- [Phase-0 实测记录：在一张 80G A100 上跑通 5 个基座模型（显存、速度与真实现象）](docs/00_base_model_deployment_notes.md)
 - [算法公式与代码旋钮全景表](docs/01_algorithm_cheatsheet.md)
 - [六大经典翻车现场（Failure Modes）消融实验指南](docs/02_failure_modes_cookbook.md)
 - [5 周开源节奏与实验排期路线图](docs/03_roadmap_and_publishing_guide.md)
