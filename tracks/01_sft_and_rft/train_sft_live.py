@@ -199,7 +199,7 @@ def run_live_eval(
     device: torch.device,
     step: int,
     n_samples: int = 4,
-    max_new_tokens: int = 512,
+    max_new_tokens: int = 1280,
 ) -> dict:
     was_training = model.training
     model.eval()
@@ -310,7 +310,7 @@ def main() -> None:
     parser.add_argument(
         "--model",
         type=str,
-        default=f"/scratch/{os.environ.get('USER', 'ziyi_tang')}/models/Qwen3-1.7B-Base",
+        default=f"/scratch/{os.environ.get('USER', 'user')}/models/Qwen3-1.7B-Base",
     )
     parser.add_argument("--data-jsonl", type=Path, default=Path("data/sft_math_1500.jsonl"))
     parser.add_argument("--output-dir", type=Path, default=None)

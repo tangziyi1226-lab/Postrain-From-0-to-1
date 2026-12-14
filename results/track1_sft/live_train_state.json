@@ -1,0 +1,1119 @@
+{
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "model_short": "Qwen3-1.7B-Base",
+  "step": 150,
+  "total_steps": 150,
+  "status": "completed",
+  "status_text": "训练完成！权重已存至 checkpoints/01_sft_Qwen3-1.7B-Base",
+  "lr": 2.002436829384845e-06,
+  "vram_gb": 22.134877681732178,
+  "elapsed_s": 883.2124841213226,
+  "eta_text": "总耗时 14分51秒",
+  "train_history": [
+    {
+      "step": 1,
+      "loss": 0.7879,
+      "grad_norm": 10.688,
+      "tokens": 4156
+    },
+    {
+      "step": 2,
+      "loss": 0.9053,
+      "grad_norm": 8.562,
+      "tokens": 5242
+    },
+    {
+      "step": 3,
+      "loss": 0.812,
+      "grad_norm": 9.25,
+      "tokens": 5859
+    },
+    {
+      "step": 4,
+      "loss": 0.8477,
+      "grad_norm": 8.062,
+      "tokens": 6979
+    },
+    {
+      "step": 5,
+      "loss": 0.6995,
+      "grad_norm": 6.75,
+      "tokens": 6352
+    },
+    {
+      "step": 6,
+      "loss": 0.6728,
+      "grad_norm": 5.688,
+      "tokens": 5815
+    },
+    {
+      "step": 7,
+      "loss": 0.8139,
+      "grad_norm": 5.688,
+      "tokens": 6696
+    },
+    {
+      "step": 8,
+      "loss": 0.8393,
+      "grad_norm": 9.938,
+      "tokens": 1691
+    },
+    {
+      "step": 9,
+      "loss": 0.8127,
+      "grad_norm": 7.031,
+      "tokens": 2818
+    },
+    {
+      "step": 10,
+      "loss": 0.6884,
+      "grad_norm": 5.188,
+      "tokens": 6501
+    },
+    {
+      "step": 11,
+      "loss": 0.7384,
+      "grad_norm": 6.438,
+      "tokens": 3380
+    },
+    {
+      "step": 12,
+      "loss": 0.6975,
+      "grad_norm": 4.188,
+      "tokens": 7577
+    },
+    {
+      "step": 13,
+      "loss": 0.6206,
+      "grad_norm": 4.594,
+      "tokens": 5017
+    },
+    {
+      "step": 14,
+      "loss": 0.6811,
+      "grad_norm": 4.875,
+      "tokens": 3920
+    },
+    {
+      "step": 15,
+      "loss": 0.7587,
+      "grad_norm": 4.375,
+      "tokens": 4686
+    },
+    {
+      "step": 16,
+      "loss": 0.5779,
+      "grad_norm": 3.516,
+      "tokens": 7084
+    },
+    {
+      "step": 17,
+      "loss": 0.7023,
+      "grad_norm": 4.156,
+      "tokens": 5563
+    },
+    {
+      "step": 18,
+      "loss": 0.6225,
+      "grad_norm": 4.344,
+      "tokens": 3848
+    },
+    {
+      "step": 19,
+      "loss": 0.6288,
+      "grad_norm": 4.906,
+      "tokens": 4586
+    },
+    {
+      "step": 20,
+      "loss": 0.5143,
+      "grad_norm": 4.75,
+      "tokens": 2385
+    },
+    {
+      "step": 21,
+      "loss": 0.6644,
+      "grad_norm": 4.938,
+      "tokens": 5625
+    },
+    {
+      "step": 22,
+      "loss": 0.6437,
+      "grad_norm": 4.531,
+      "tokens": 3405
+    },
+    {
+      "step": 23,
+      "loss": 0.689,
+      "grad_norm": 3.266,
+      "tokens": 7897
+    },
+    {
+      "step": 24,
+      "loss": 0.6495,
+      "grad_norm": 3.266,
+      "tokens": 6741
+    },
+    {
+      "step": 25,
+      "loss": 0.5824,
+      "grad_norm": 3.766,
+      "tokens": 4183
+    },
+    {
+      "step": 26,
+      "loss": 0.6506,
+      "grad_norm": 3.703,
+      "tokens": 5453
+    },
+    {
+      "step": 27,
+      "loss": 0.6593,
+      "grad_norm": 4.25,
+      "tokens": 4387
+    },
+    {
+      "step": 28,
+      "loss": 0.5521,
+      "grad_norm": 2.906,
+      "tokens": 7952
+    },
+    {
+      "step": 29,
+      "loss": 0.6566,
+      "grad_norm": 3.141,
+      "tokens": 6044
+    },
+    {
+      "step": 30,
+      "loss": 0.533,
+      "grad_norm": 3.031,
+      "tokens": 5729
+    },
+    {
+      "step": 31,
+      "loss": 0.676,
+      "grad_norm": 4.188,
+      "tokens": 4786
+    },
+    {
+      "step": 32,
+      "loss": 0.6721,
+      "grad_norm": 3.344,
+      "tokens": 4639
+    },
+    {
+      "step": 33,
+      "loss": 0.5717,
+      "grad_norm": 3.062,
+      "tokens": 5964
+    },
+    {
+      "step": 34,
+      "loss": 0.6618,
+      "grad_norm": 3.016,
+      "tokens": 6281
+    },
+    {
+      "step": 35,
+      "loss": 0.6569,
+      "grad_norm": 3.234,
+      "tokens": 6786
+    },
+    {
+      "step": 36,
+      "loss": 0.5898,
+      "grad_norm": 4.562,
+      "tokens": 4341
+    },
+    {
+      "step": 37,
+      "loss": 0.5672,
+      "grad_norm": 3.25,
+      "tokens": 4900
+    },
+    {
+      "step": 38,
+      "loss": 0.5784,
+      "grad_norm": 3.859,
+      "tokens": 5921
+    },
+    {
+      "step": 39,
+      "loss": 0.6864,
+      "grad_norm": 3.344,
+      "tokens": 5152
+    },
+    {
+      "step": 40,
+      "loss": 0.5147,
+      "grad_norm": 2.922,
+      "tokens": 7482
+    },
+    {
+      "step": 41,
+      "loss": 0.5698,
+      "grad_norm": 4.312,
+      "tokens": 3157
+    },
+    {
+      "step": 42,
+      "loss": 0.6205,
+      "grad_norm": 3.781,
+      "tokens": 5156
+    },
+    {
+      "step": 43,
+      "loss": 0.5087,
+      "grad_norm": 3.047,
+      "tokens": 6878
+    },
+    {
+      "step": 44,
+      "loss": 0.4853,
+      "grad_norm": 5.5,
+      "tokens": 3942
+    },
+    {
+      "step": 45,
+      "loss": 0.5821,
+      "grad_norm": 2.781,
+      "tokens": 8717
+    },
+    {
+      "step": 46,
+      "loss": 0.5483,
+      "grad_norm": 3.578,
+      "tokens": 4862
+    },
+    {
+      "step": 47,
+      "loss": 0.4896,
+      "grad_norm": 5.719,
+      "tokens": 2772
+    },
+    {
+      "step": 48,
+      "loss": 0.496,
+      "grad_norm": 3.469,
+      "tokens": 4510
+    },
+    {
+      "step": 49,
+      "loss": 0.6303,
+      "grad_norm": 3.469,
+      "tokens": 4855
+    },
+    {
+      "step": 50,
+      "loss": 0.5955,
+      "grad_norm": 4.219,
+      "tokens": 3918
+    },
+    {
+      "step": 51,
+      "loss": 0.5766,
+      "grad_norm": 3.578,
+      "tokens": 5531
+    },
+    {
+      "step": 52,
+      "loss": 0.5595,
+      "grad_norm": 3.453,
+      "tokens": 6279
+    },
+    {
+      "step": 53,
+      "loss": 0.5832,
+      "grad_norm": 3.531,
+      "tokens": 4452
+    },
+    {
+      "step": 54,
+      "loss": 0.6098,
+      "grad_norm": 3.5,
+      "tokens": 5676
+    },
+    {
+      "step": 55,
+      "loss": 0.5851,
+      "grad_norm": 3.109,
+      "tokens": 5423
+    },
+    {
+      "step": 56,
+      "loss": 0.4796,
+      "grad_norm": 3.219,
+      "tokens": 4980
+    },
+    {
+      "step": 57,
+      "loss": 0.5588,
+      "grad_norm": 4.062,
+      "tokens": 4126
+    },
+    {
+      "step": 58,
+      "loss": 0.6201,
+      "grad_norm": 2.734,
+      "tokens": 7970
+    },
+    {
+      "step": 59,
+      "loss": 0.5092,
+      "grad_norm": 2.484,
+      "tokens": 7999
+    },
+    {
+      "step": 60,
+      "loss": 0.5191,
+      "grad_norm": 2.641,
+      "tokens": 7616
+    },
+    {
+      "step": 61,
+      "loss": 0.4736,
+      "grad_norm": 3.156,
+      "tokens": 7052
+    },
+    {
+      "step": 62,
+      "loss": 0.5625,
+      "grad_norm": 4.219,
+      "tokens": 3473
+    },
+    {
+      "step": 63,
+      "loss": 0.5804,
+      "grad_norm": 3.828,
+      "tokens": 4819
+    },
+    {
+      "step": 64,
+      "loss": 0.5853,
+      "grad_norm": 3.609,
+      "tokens": 6475
+    },
+    {
+      "step": 65,
+      "loss": 0.5889,
+      "grad_norm": 3.875,
+      "tokens": 4860
+    },
+    {
+      "step": 66,
+      "loss": 0.6236,
+      "grad_norm": 3.438,
+      "tokens": 4166
+    },
+    {
+      "step": 67,
+      "loss": 0.4913,
+      "grad_norm": 2.938,
+      "tokens": 5684
+    },
+    {
+      "step": 68,
+      "loss": 0.5511,
+      "grad_norm": 3.938,
+      "tokens": 4170
+    },
+    {
+      "step": 69,
+      "loss": 0.4142,
+      "grad_norm": 2.859,
+      "tokens": 4775
+    },
+    {
+      "step": 70,
+      "loss": 0.5814,
+      "grad_norm": 4.031,
+      "tokens": 4307
+    },
+    {
+      "step": 71,
+      "loss": 0.4976,
+      "grad_norm": 3.234,
+      "tokens": 5338
+    },
+    {
+      "step": 72,
+      "loss": 0.5467,
+      "grad_norm": 3.125,
+      "tokens": 5921
+    },
+    {
+      "step": 73,
+      "loss": 0.4753,
+      "grad_norm": 3.75,
+      "tokens": 3227
+    },
+    {
+      "step": 74,
+      "loss": 0.513,
+      "grad_norm": 4.375,
+      "tokens": 2226
+    },
+    {
+      "step": 75,
+      "loss": 0.5448,
+      "grad_norm": 3.141,
+      "tokens": 4991
+    },
+    {
+      "step": 76,
+      "loss": 0.5793,
+      "grad_norm": 3.953,
+      "tokens": 3673
+    },
+    {
+      "step": 77,
+      "loss": 0.4882,
+      "grad_norm": 3.656,
+      "tokens": 4699
+    },
+    {
+      "step": 78,
+      "loss": 0.5863,
+      "grad_norm": 3.734,
+      "tokens": 4411
+    },
+    {
+      "step": 79,
+      "loss": 0.5453,
+      "grad_norm": 4.219,
+      "tokens": 2999
+    },
+    {
+      "step": 80,
+      "loss": 0.634,
+      "grad_norm": 3.703,
+      "tokens": 5049
+    },
+    {
+      "step": 81,
+      "loss": 0.6538,
+      "grad_norm": 2.766,
+      "tokens": 6935
+    },
+    {
+      "step": 82,
+      "loss": 0.5456,
+      "grad_norm": 3.266,
+      "tokens": 6913
+    },
+    {
+      "step": 83,
+      "loss": 0.5278,
+      "grad_norm": 3.781,
+      "tokens": 5293
+    },
+    {
+      "step": 84,
+      "loss": 0.4184,
+      "grad_norm": 2.844,
+      "tokens": 6112
+    },
+    {
+      "step": 85,
+      "loss": 0.5884,
+      "grad_norm": 3.969,
+      "tokens": 4485
+    },
+    {
+      "step": 86,
+      "loss": 0.5255,
+      "grad_norm": 2.875,
+      "tokens": 6414
+    },
+    {
+      "step": 87,
+      "loss": 0.5787,
+      "grad_norm": 7.156,
+      "tokens": 1657
+    },
+    {
+      "step": 88,
+      "loss": 0.4623,
+      "grad_norm": 3.297,
+      "tokens": 5068
+    },
+    {
+      "step": 89,
+      "loss": 0.5477,
+      "grad_norm": 2.797,
+      "tokens": 6812
+    },
+    {
+      "step": 90,
+      "loss": 0.5382,
+      "grad_norm": 3.172,
+      "tokens": 4716
+    },
+    {
+      "step": 91,
+      "loss": 0.5129,
+      "grad_norm": 3.109,
+      "tokens": 5137
+    },
+    {
+      "step": 92,
+      "loss": 0.4803,
+      "grad_norm": 3.469,
+      "tokens": 5642
+    },
+    {
+      "step": 93,
+      "loss": 0.4532,
+      "grad_norm": 2.266,
+      "tokens": 7628
+    },
+    {
+      "step": 94,
+      "loss": 0.5316,
+      "grad_norm": 3.094,
+      "tokens": 5102
+    },
+    {
+      "step": 95,
+      "loss": 0.4341,
+      "grad_norm": 3.094,
+      "tokens": 5512
+    },
+    {
+      "step": 96,
+      "loss": 0.5081,
+      "grad_norm": 3.781,
+      "tokens": 4154
+    },
+    {
+      "step": 97,
+      "loss": 0.4513,
+      "grad_norm": 2.391,
+      "tokens": 8410
+    },
+    {
+      "step": 98,
+      "loss": 0.4238,
+      "grad_norm": 5.0,
+      "tokens": 1348
+    },
+    {
+      "step": 99,
+      "loss": 0.4503,
+      "grad_norm": 2.766,
+      "tokens": 5398
+    },
+    {
+      "step": 100,
+      "loss": 0.5105,
+      "grad_norm": 3.078,
+      "tokens": 5687
+    },
+    {
+      "step": 101,
+      "loss": 0.5236,
+      "grad_norm": 3.438,
+      "tokens": 4648
+    },
+    {
+      "step": 102,
+      "loss": 0.5307,
+      "grad_norm": 2.875,
+      "tokens": 5879
+    },
+    {
+      "step": 103,
+      "loss": 0.4851,
+      "grad_norm": 3.047,
+      "tokens": 6470
+    },
+    {
+      "step": 104,
+      "loss": 0.4535,
+      "grad_norm": 3.516,
+      "tokens": 4510
+    },
+    {
+      "step": 105,
+      "loss": 0.5067,
+      "grad_norm": 2.641,
+      "tokens": 6005
+    },
+    {
+      "step": 106,
+      "loss": 0.463,
+      "grad_norm": 4.031,
+      "tokens": 3304
+    },
+    {
+      "step": 107,
+      "loss": 0.4116,
+      "grad_norm": 3.078,
+      "tokens": 5218
+    },
+    {
+      "step": 108,
+      "loss": 0.4976,
+      "grad_norm": 3.078,
+      "tokens": 6832
+    },
+    {
+      "step": 109,
+      "loss": 0.5086,
+      "grad_norm": 3.969,
+      "tokens": 5390
+    },
+    {
+      "step": 110,
+      "loss": 0.5169,
+      "grad_norm": 4.125,
+      "tokens": 2969
+    },
+    {
+      "step": 111,
+      "loss": 0.4621,
+      "grad_norm": 2.938,
+      "tokens": 5620
+    },
+    {
+      "step": 112,
+      "loss": 0.5532,
+      "grad_norm": 2.406,
+      "tokens": 7556
+    },
+    {
+      "step": 113,
+      "loss": 0.4928,
+      "grad_norm": 4.25,
+      "tokens": 2925
+    },
+    {
+      "step": 114,
+      "loss": 0.5109,
+      "grad_norm": 2.641,
+      "tokens": 5676
+    },
+    {
+      "step": 115,
+      "loss": 0.4787,
+      "grad_norm": 3.844,
+      "tokens": 4312
+    },
+    {
+      "step": 116,
+      "loss": 0.4983,
+      "grad_norm": 4.094,
+      "tokens": 2734
+    },
+    {
+      "step": 117,
+      "loss": 0.4983,
+      "grad_norm": 3.297,
+      "tokens": 4709
+    },
+    {
+      "step": 118,
+      "loss": 0.5003,
+      "grad_norm": 2.812,
+      "tokens": 5630
+    },
+    {
+      "step": 119,
+      "loss": 0.6613,
+      "grad_norm": 3.734,
+      "tokens": 4987
+    },
+    {
+      "step": 120,
+      "loss": 0.5388,
+      "grad_norm": 3.594,
+      "tokens": 4413
+    },
+    {
+      "step": 121,
+      "loss": 0.4568,
+      "grad_norm": 2.719,
+      "tokens": 5979
+    },
+    {
+      "step": 122,
+      "loss": 0.4317,
+      "grad_norm": 3.031,
+      "tokens": 5224
+    },
+    {
+      "step": 123,
+      "loss": 0.5779,
+      "grad_norm": 2.578,
+      "tokens": 8191
+    },
+    {
+      "step": 124,
+      "loss": 0.5424,
+      "grad_norm": 4.094,
+      "tokens": 3535
+    },
+    {
+      "step": 125,
+      "loss": 0.5367,
+      "grad_norm": 2.969,
+      "tokens": 6317
+    },
+    {
+      "step": 126,
+      "loss": 0.4594,
+      "grad_norm": 2.891,
+      "tokens": 4737
+    },
+    {
+      "step": 127,
+      "loss": 0.4868,
+      "grad_norm": 3.25,
+      "tokens": 6010
+    },
+    {
+      "step": 128,
+      "loss": 0.4892,
+      "grad_norm": 3.75,
+      "tokens": 4179
+    },
+    {
+      "step": 129,
+      "loss": 0.5842,
+      "grad_norm": 3.016,
+      "tokens": 6055
+    },
+    {
+      "step": 130,
+      "loss": 0.5299,
+      "grad_norm": 3.547,
+      "tokens": 5090
+    },
+    {
+      "step": 131,
+      "loss": 0.4314,
+      "grad_norm": 3.75,
+      "tokens": 4396
+    },
+    {
+      "step": 132,
+      "loss": 0.4225,
+      "grad_norm": 5.594,
+      "tokens": 3576
+    },
+    {
+      "step": 133,
+      "loss": 0.4232,
+      "grad_norm": 2.812,
+      "tokens": 6255
+    },
+    {
+      "step": 134,
+      "loss": 0.3753,
+      "grad_norm": 3.922,
+      "tokens": 3274
+    },
+    {
+      "step": 135,
+      "loss": 0.4351,
+      "grad_norm": 2.969,
+      "tokens": 5672
+    },
+    {
+      "step": 136,
+      "loss": 0.5846,
+      "grad_norm": 3.016,
+      "tokens": 6105
+    },
+    {
+      "step": 137,
+      "loss": 0.4734,
+      "grad_norm": 3.312,
+      "tokens": 5647
+    },
+    {
+      "step": 138,
+      "loss": 0.5,
+      "grad_norm": 3.438,
+      "tokens": 5876
+    },
+    {
+      "step": 139,
+      "loss": 0.5077,
+      "grad_norm": 2.859,
+      "tokens": 5604
+    },
+    {
+      "step": 140,
+      "loss": 0.4407,
+      "grad_norm": 4.75,
+      "tokens": 2446
+    },
+    {
+      "step": 141,
+      "loss": 0.4793,
+      "grad_norm": 2.891,
+      "tokens": 5857
+    },
+    {
+      "step": 142,
+      "loss": 0.4546,
+      "grad_norm": 3.25,
+      "tokens": 6206
+    },
+    {
+      "step": 143,
+      "loss": 0.5426,
+      "grad_norm": 3.781,
+      "tokens": 4296
+    },
+    {
+      "step": 144,
+      "loss": 0.5196,
+      "grad_norm": 3.141,
+      "tokens": 5614
+    },
+    {
+      "step": 145,
+      "loss": 0.4691,
+      "grad_norm": 2.719,
+      "tokens": 5574
+    },
+    {
+      "step": 146,
+      "loss": 0.4918,
+      "grad_norm": 3.578,
+      "tokens": 4301
+    },
+    {
+      "step": 147,
+      "loss": 0.4251,
+      "grad_norm": 3.469,
+      "tokens": 3769
+    },
+    {
+      "step": 148,
+      "loss": 0.5204,
+      "grad_norm": 3.594,
+      "tokens": 4750
+    },
+    {
+      "step": 149,
+      "loss": 0.453,
+      "grad_norm": 3.891,
+      "tokens": 4111
+    },
+    {
+      "step": 150,
+      "loss": 0.434,
+      "grad_norm": 2.641,
+      "tokens": 5884
+    }
+  ],
+  "eval_history": [
+    {
+      "step": 0,
+      "pass1": 22.5,
+      "pass4": 60.0,
+      "format_ok": 0.0,
+      "avg_tokens": 298.4,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>reasoning process here .waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey\n.waitKey",
+          "tokens": 513,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>umably, the roots of the quadratic equation \\(x^2 - 7x + 9 = 0\\) are \\(r\\) and \\(s\\). We can use Vieta's formulas to find the sum and product of the roots:\n\\[\nr + s = 7\n\\]\n\\[\nrs = 9\n\\]\n\nTo find \\(r^3 + s^3\\), we can use the identity:\n\\[\nr^3 + s^3 = (r + s)(r^2 - rs + s^2)\n\\]\n\nFirst, we need to find \\(r^2 + s^2\\). We can use the identity:\n\\[\nr^2 + s^2 = (r + s)^2 - 2rs\n\\]\n\nSubstituting the values we know:\n\\[\nr^2 + s^2 = 7^2 - 2 \\cdot 9 = 49 - 18 = 31\n\\]\n\nNow, we can find \\(r^2 - rs + s^2\\):\n\\[\nr^2 - rs + s^2 = 31 - 9 = 22\n\\]\n\nFinally, we can find \\(r^3 + s^3\\):\n\\[\nr^3 + s^3 = (r + s)(r^2 - rs + s^2) = 7 \\cdot 22 = 154\n\\]\n\n\\boxed{154}",
+          "tokens": 308,
+          "stopped_cleanly": true,
+          "math_ok": true,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "pass1": 17.5,
+      "pass4": 60.0,
+      "format_ok": 0.0,
+      "avg_tokens": 398.1,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>The train travels 120 km in 1.5 hours, so its speed is 120/1.5 = 80 km/h.\nThe train travels 80 km in 30 minutes, so its speed is 80/0.5 = 160 km/h.\nThe total distance traveled is 120 + 80 = 200 km.\nThe total time taken is 1.5 + 0.5 = 2 hours.\nThe average speed is 200/2 = 100 km/h.\nThe answer is 100\n.urlencoded\n��安到北京的高铁票价是215元，比原来便宜了50元，现在西安到北京的高铁票价是原来的百分之几？\nAssistant:\n.urlencoded\n原来西安到北京的高铁票价是215+50=265元\n现在西安到北京的高铁票价是265÷215=120%\nThe answer is 120",
+          "tokens": 217,
+          "stopped_cleanly": true,
+          "math_ok": false,
+          "format_ok": false
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>The sum of the roots is 7 and the product is 9.\nBy the sum of cubes formula, r^3 + s^3 = (r + s)(r^2 - rs + s^2).\nWe know that r + s = 7 and rs = 9.\nWe can compute r^2 - rs + s^2 = (r + s)^2 - 3rs = 7^2 - 3(9) = 49 - 27 = 22.\nTherefore, r^3 + s^3 = (r + s)(r^2 - rs + s^2) = 7(22) = 154.\n𬜯\n<answer>\\boxed{154}</answer>",
+          "tokens": 158,
+          "stopped_cleanly": true,
+          "math_ok": true,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 50,
+      "pass1": 15.0,
+      "pass4": 40.0,
+      "format_ok": 0.0,
+      "avg_tokens": 483.1,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>Okay, let's see. I need to find the average speed of a train for the entire trip. The train travels 120 km in 1.5 hours and then 80 km in 30 minutes. Hmm, average speed is total distance divided by total time. So first, I need to calculate the total distance and the total time taken for the trip.\n\nLet me start with the total distance. The train first travels 120 km and then 80 km. So total distance is 120 + 80 = 200 km. That's straightforward.\n\nNow, the total time. The first part is 1.5 hours, and the second part is 30 minutes. But wait, 30 minutes is half an hour. So total time is 1.5 + 0.5 = 2 hours. That makes sense.\n\nSo, average speed = total distance / total time = 200 km / 2 hours = 100 km/h. That seems right. But let me double-check to make sure I didn't make any mistakes.\n\nFirst, total distance: 120 + 80 = 200 km. Correct. Total time: 1.5 hours + 0.5 hours = 2 hours. Correct. Then, 200 divided by 2 is 100. Yep, that's the answer. No errors here. So the average speed is 100 km/h.\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베이스\n��이터베",
+          "tokens": 591,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>Okay, let's see. I need to find the sum of the cubes of the roots of the quadratic equation x² - 7x + 9 = 0. Hmm, roots r and s. I remember that for a quadratic equation ax² + bx + c = 0, the sum of the roots is -b/a, and the product is c/a. So, here a is 1, b is -7, and c is 9. Therefore, r + s = -(-7)/1 = 7, and rs = 9/1 = 9. \n\nNow, I need to find r³ + s³. I recall that there's a formula for the sum of cubes: r³ + s³ = (r + s)(r² - rs + s²). Let me check that formula. Yes, that's correct. So, substituting the known values, r³ + s³ = (7)(r² - 9 + s²). Wait, but r² + s² is another expression I need to find. Hmm, maybe I can find r² + s² using the identity (r + s)² = r² + 2rs + s². Let me try that. \n\nGiven r + s = 7 and rs = 9, then (7)² = r² + 2*9 + s², which simplifies to 49 = r² + 18 + s². Subtracting 18 from both sides gives r² + s² = 49 - 18 = 31. So, r² + s² = 31. \n\nNow, going back to the sum of cubes formula: r³ + s³ = (r + s)(r² - rs + s²) = 7*(31 - 9) = 7*(22) = 154. \n\nWait, let me verify each step to make sure I didn't make any mistakes. First, the sum of roots is indeed 7, and product is 9. Then, using (r + s)² = r² + 2rs + s², I got r² + s² = 31. Then, substituting into the sum of cubes formula, 7*(31 - 9) = 7*22 = 154. That seems right. \n\nBut just to be thorough, maybe I can",
+          "tokens": 511,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 75,
+      "pass1": 15.0,
+      "pass4": 40.0,
+      "format_ok": 12.5,
+      "avg_tokens": 489.8,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>Okay, let's see. I need to find the average speed of a train for the entire trip. The train travels 120 km in 1.5 hours and then 80 km in 30 minutes. Hmm, average speed is total distance divided by total time. So first, I need to calculate the total distance and the total time taken for the trip.\n\nTotal distance is straightforward: 120 km + 80 km = 200 km. That's the first part. Now, the time. The first part is 1.5 hours, and the second part is 30 minutes. But wait, 30 minutes is a quarter of an hour. So, total time is 1.5 hours + 0.5 hours = 2 hours. That makes sense.\n\nSo, total distance is 200 km, and total time is 2 hours. Therefore, average speed is 200 km / 2 hours = 100 km/h. But let me double-check to make sure I didn't make any mistakes. The problem says the train travels 120 km in 1.5 hours and then 80 km in 30 minutes. So, 1.5 hours is 1 hour and 30 minutes, which is 1.5 hours. 30 minutes is 0.5 hours. So, total time is 1.5 + 0.5 = 2 hours. Total distance is 120 + 80 = 200 km. So, 200 km divided by 2 hours is indeed 100 km/h. That seems right.\n\nWait, but let me think again. Sometimes, when dealing with time, it's easy to mix up hours and minutes. For example, 1.5 hours is 1 hour and 30 minutes, which is 1.5 hours. 30 minutes is 0.5 hours. So, total time is 1.5 + 0.5 = 2 hours. Total distance is 120 + 80 = 200 km. So, average speed is 200/2 = 100 km/h. Yep, that's correct. No mistakes here. So, the answer should be 100 km/h.\n</think>\n<answer>\\boxed{100}</answer>",
+          "tokens": 507,
+          "stopped_cleanly": true,
+          "math_ok": true,
+          "format_ok": true
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>Okay, let's see. I need to find the sum of the cubes of the roots of the quadratic equation x² - 7x + 9 = 0. Hmm, roots r and s. I remember that for a quadratic equation ax² + bx + c = 0, the sum of the roots is -b/a and the product is c/a. So, in this case, a is 1, b is -7, and c is 9. Therefore, the sum of the roots r + s should be -(-7)/1 = 7, and the product rs should be 9/1 = 9. \n\nNow, I need to compute r³ + s³. I recall that there's a formula for the sum of cubes: r³ + s³ = (r + s)(r² - rs + s²). Let me check that formula. Yes, that's correct. So, substituting the known values, we have (r + s)(r² - rs + s²). We already know r + s = 7 and rs = 9. So, the expression becomes 7*(r² - 9 + s²). \n\nWait, but r² + s² is another expression I need to find. I remember that (r + s)² = r² + 2rs + s². So, rearranging that, r² + s² = (r + s)² - 2rs. Plugging in the known values: (7)² - 2*9 = 49 - 18 = 31. Therefore, r² + s² = 31. \n\nNow, substituting back into the original expression: 7*(31 - 9) = 7*(22) = 154. So, r³ + s³ = 154. \n\nWait, let me verify this step-by-step to make sure I didn't make any mistakes. Starting again: r + s = 7, rs = 9. Then, r² + s² = (r + s)² - 2rs = 49 - 18 = 31. Then, r³ + s³ = (r + s)(r² - rs + s²) = 7*(31 - 9) = 7*22 = 154. Yep, that seems right. \n\nAlternatively, maybe there",
+          "tokens": 511,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 100,
+      "pass1": 10.0,
+      "pass4": 30.0,
+      "format_ok": 5.0,
+      "avg_tokens": 484.1,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>Okay, let's see. I need to find the average speed of a train for the entire trip. The train travels 120 km in 1.5 hours and then 80 km in 30 minutes. Hmm, average speed is total distance divided by total time. So first, I need to calculate the total distance and the total time taken for the trip.\n\nLet me start with the first part. The train travels 120 km in 1.5 hours. So the first leg of the trip is 120 km. Then, it travels another 80 km in 30 minutes. So the second part is 80 km. The total distance is 120 km + 80 km = 200 km. That's straightforward.\n\nNow, the total time. The first part is 1.5 hours, and the second part is 30 minutes. But wait, 30 minutes is half an hour. So the total time is 1.5 hours + 0.5 hours = 2 hours. That makes sense.\n\nSo the average speed is total distance divided by total time. So 200 km divided by 2 hours. Let me calculate that. 200 divided by 2 is 100. So the average speed is 100 km/h. But wait, let me check again to make sure I didn't make a mistake.\n\nFirst, total distance: 120 + 80 = 200 km. Total time: 1.5 + 0.5 = 2 hours. So 200 divided by 2 is indeed 100. That seems right. But just to be thorough, maybe I should check the units. The units of distance are km, and time is hours, so the average speed should be in km/h, which it is. So that's correct.\n\nWait, but let me think again. Sometimes, when dealing with average speed, especially when there are different speeds for different parts of the trip, the formula is different. The average speed is the total distance divided by the total time. So in this case, since the time is given in hours for both parts, adding them up gives the total time. So 1.5 + 0.5 = 2 hours. Then 200 divided by 2 is 100. Yep, that's correct.\n\nAlternatively, maybe",
+          "tokens": 511,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>Okay, so I need to find the value of r^3 + s^3 where r and s are the roots of the quadratic equation x^2 - 7x + 9 = 0. Hmm, let me think about how to approach this. \n\nFirst, I remember that for a quadratic equation ax^2 + bx + c = 0, the sum of the roots is given by -b/a, and the product is c/a. So for this equation, a is 1, b is -7, and c is 9. Therefore, the sum of the roots r + s should be -(-7)/1 = 7, and the product rs should be 9/1 = 9. \n\nNow, I need to compute r^3 + s^3. I recall that there's a formula for the sum of cubes: r^3 + s^3 = (r + s)(r^2 - rs + s^2). Let me check if that's correct. Yes, because (r + s)^3 = r^3 + 3r^2s + 3rs^2 + s^3, so rearranging gives r^3 + s^3 = (r + s)^3 - 3rs(r + s). Wait, that's another formula. Hmm, maybe I should use both formulas to see if they give the same result. Let me try both.\n\nFirst, using the first formula: r^3 + s^3 = (r + s)(r^2 - rs + s^2). Since I know r + s = 7 and rs = 9, I can substitute those values in. So r^2 + s^2 = (r + s)^2 - 2rs = 7^2 - 2*9 = 49 - 18 = 31. Then r^2 - rs + s^2 = 31 - 9 = 22. Therefore, r^3 + s^3 = 7*22 = 154. \n\nAlternatively, using the second formula: r^3 + s^3 = (r + s)^3 - 3rs(r + s). Plugging in the known values: (7)^3 - 3*9*7 = 343 - 189 = 154. Both methods give the same result, which is a good check. \n\nWait,",
+          "tokens": 511,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 125,
+      "pass1": 7.5,
+      "pass4": 20.0,
+      "format_ok": 7.5,
+      "avg_tokens": 505.9,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>Okay, let's see. I need to find the average speed of a train for the entire trip. The train travels 120 km in 1.5 hours and then 80 km in 30 minutes. Hmm, average speed is total distance divided by total time. So first, I need to calculate the total distance and the total time taken for the trip.\n\nLet me start with the first part. The train travels 120 km in 1.5 hours. So the first leg of the trip is 120 km. Then, it travels another 80 km in 30 minutes. So the second part is 80 km. The total distance is 120 km + 80 km = 200 km. That's straightforward.\n\nNow, for the time. The first part is 1.5 hours, and the second part is 30 minutes. But wait, 30 minutes is half an hour. So the total time is 1.5 hours + 0.5 hours = 2 hours. That makes sense.\n\nSo the average speed is total distance divided by total time. So 200 km divided by 2 hours. Let me calculate that. 200 divided by 2 is 100. So the average speed is 100 km/h. But wait, let me check again to make sure I didn't make a mistake.\n\nFirst, total distance: 120 + 80 = 200 km. Total time: 1.5 + 0.5 = 2 hours. So 200 divided by 2 is indeed 100. That seems right. But just to be thorough, maybe I should check the units. The units are km/h, which is consistent here. So the answer should be 100 km/h. I think that's correct.\n</think>\n<answer>\\boxed{100}</answer>",
+          "tokens": 412,
+          "stopped_cleanly": true,
+          "math_ok": true,
+          "format_ok": true
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>Okay, so I need to find the value of r^3 + s^3 where r and s are the roots of the quadratic equation x^2 - 7x + 9 = 0. Hmm, let me think about how to approach this. \n\nFirst, I remember that for a quadratic equation ax^2 + bx + c = 0, the sum of the roots is given by -b/a, and the product is c/a. So in this case, a is 1, b is -7, and c is 9. Therefore, the sum of the roots r + s should be -(-7)/1 = 7, and the product rs should be 9/1 = 9. \n\nNow, I need to compute r^3 + s^3. I recall that there's a formula for the sum of cubes: r^3 + s^3 = (r + s)(r^2 - rs + s^2). Let me check that formula. Yes, that's correct. So if I can find r^2 - rs + s^2, then I can multiply it by (r + s) to get r^3 + s^3. \n\nBut how do I find r^2 - rs + s^2? Hmm, maybe I can express that in terms of the sum and product of the roots. Let me see. Since r + s = 7 and rs = 9, then r^2 + s^2 = (r + s)^2 - 2rs. Let me compute that. \n\nCalculating (r + s)^2: 7^2 = 49. Then subtract 2 times the product: 49 - 2*9 = 49 - 18 = 31. So r^2 + s^2 = 31. \n\nNow, r^2 - rs + s^2 = (r^2 + s^2) - rs = 31 - 9 = 22. \n\nTherefore, r^3 + s^3 = (r + s)(r^2 - rs + s^2) = 7 * 22 = 154. \n\nWait, let me verify this step-by-step to make sure I didn't make any mistakes. \n\nFirst, the sum of roots: -b/a = 7. Correct. \n\nProduct of roots: c/a = 9. Correct.",
+          "tokens": 510,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        }
+      ]
+    },
+    {
+      "step": 150,
+      "pass1": 7.5,
+      "pass4": 20.0,
+      "format_ok": 5.0,
+      "avg_tokens": 493.9,
+      "samples": [
+        {
+          "title": "题 1：火车平均速度陷阱题",
+          "question": "A train travels 120 km in 1.5 hours, and then 80 km in 30 minutes. What is its average speed in km/h for the entire trip?",
+          "gt": "100",
+          "text": "<think>Okay, let's see. I need to find the average speed of a train for the entire trip. The train travels 120 km in 1.5 hours and then 80 km in 30 minutes. Hmm, average speed is total distance divided by total time. So first, I should calculate the total distance and the total time taken for the trip.\n\nTotal distance is straightforward: 120 km + 80 km = 200 km. That's the first part. Now, the time. The first part is 1.5 hours, and the second part is 30 minutes. But wait, 30 minutes is a quarter of an hour. So, total time is 1.5 hours + 0.5 hours = 2 hours. That makes sense.\n\nSo, total distance is 200 km, and total time is 2 hours. Therefore, average speed is 200 km divided by 2 hours, which is 100 km/h. But let me double-check to make sure I didn't make any mistakes.\n\nFirst, total distance: 120 + 80 = 200. Correct. Total time: 1.5 + 0.5 = 2. Correct. So, 200 divided by 2 is indeed 100. No errors there. The problem might be in the units or something, but the numbers seem right. The question is asking for the average speed, so as long as the units are consistent, that should be the answer. The units are km/h, which is the standard unit for speed. So, the answer should be 100 km/h. I think that's it.\n</think>\n<answer>\\boxed{100}</answer>",
+          "tokens": 374,
+          "stopped_cleanly": true,
+          "math_ok": true,
+          "format_ok": true
+        },
+        {
+          "title": "题 2：韦达定理 (r³+s³=154)",
+          "question": "Let r and s be the roots of x^2 - 7x + 9 = 0. Compute r^3 + s^3.",
+          "gt": "154",
+          "text": "<think>Okay, so I need to find the value of r^3 + s^3 where r and s are the roots of the quadratic equation x^2 - 7x + 9 = 0. Hmm, let me think about how to approach this. \n\nFirst, I remember that for a quadratic equation ax^2 + bx + c = 0, the sum of the roots is given by -b/a, and the product is c/a. So in this case, a is 1, b is -7, and c is 9. Therefore, the sum of the roots r + s should be -(-7)/1 = 7, and the product rs should be 9/1 = 9. \n\nNow, I need to compute r^3 + s^3. I recall that there's a formula for the sum of cubes: r^3 + s^3 = (r + s)(r^2 - rs + s^2). Let me check that formula. Yes, that's correct. So if I can find r + s and rs, then I can compute r^2 - rs + s^2, and then multiply by (r + s) to get r^3 + s^3.\n\nI already have r + s = 7 and rs = 9. So, r^2 - rs + s^2 is equal to (r + s)^2 - 3rs. Let me verify that. Expanding (r + s)^2 gives r^2 + 2rs + s^2. Then subtracting 3rs would be r^2 + 2rs + s^2 - 3rs = r^2 - rs + s^2. So yes, that's correct. Therefore, r^2 - rs + s^2 = (r + s)^2 - 3rs = 7^2 - 3*9 = 49 - 27 = 22. \n\nThen, r^3 + s^3 = (r + s)(r^2 - rs + s^2) = 7 * 22 = 154. \n\nWait, let me double-check my steps to make sure I didn't make any mistakes. \n\nFirst, the sum and product of the roots are correct. Then, the formula for r^3 + s^3 is (r + s)(r^2 - rs + s^2), which is correct.",
+          "tokens": 511,
+          "stopped_cleanly": false,
+          "math_ok": false,
+          "format_ok": false
+        }
+      ]
+    }
+  ]
+}

@@ -154,6 +154,7 @@ bash tracks/05_on_policy_distillation/run.sh opd --dry-run
 
 ## 核心深度阅读文档
 - [Phase-0 实测记录：在一张 80G A100 上跑通 5 个基座模型（显存、速度与真实现象）](docs/00_base_model_deployment_notes.md)
+- [路线一实测笔记：15 分钟用 1,500 条数据把 Qwen3-1.7B-Base 从 25% 训到 71.25%](docs/04_track1_sft_experiment_notes.md)
 - [算法公式与代码旋钮全景表](docs/01_algorithm_cheatsheet.md)
 - [六大经典翻车现场（Failure Modes）消融实验指南](docs/02_failure_modes_cookbook.md)
 - [5 周开源节奏与实验排期路线图](docs/03_roadmap_and_publishing_guide.md)

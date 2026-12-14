@@ -76,6 +76,8 @@ MODEL=Qwen/Qwen3-8B-Base MAX_SEQ_LEN=16384 LR=1e-5 \
 
 ## 三、实验结果与核心结论（Results）
 
+> **最新单卡实测报告**：我们已在单张 A100（仅占 `22.1 GB` 显存）上用 `1,000 GSM8K + 500 OpenThoughts` 实训 `Qwen3-1.7B-Base` 150 步（14 分 51 秒），`Pass@1` 从 **`25.00%` 跃升至 `71.25%`**，`Pass@8` 达 **`100.0%`**。完整配置、`:6006` 随堂考“512 词截断假跌”破案与原题进化对比见 [`docs/04_track1_sft_experiment_notes.md`](../../docs/04_track1_sft_experiment_notes.md)。
+
 ### 3.1 系统吞吐量表现（Padding vs Varlen Sequence Packing）
 在长思维链数据集（样本长度跨度 `512 ~ 16,384` Tokens）上，开启 FlashAttention Varlen Packing + `token_mean` 相比传统静态 Padding：
 - **有效 Token 利用率**：从 `~28%` 提升至 **`>96%`**；
