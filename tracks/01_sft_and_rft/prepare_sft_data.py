@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import re
 import sys
@@ -137,6 +138,8 @@ def main() -> None:
         print(f"Source : {sample['source']} | ID: {sample['id']}")
         print(f"Prompt : ...{sample['prompt'][-140:]!r}")
         print(f"Target : {sample['response'][:240]!r}...")
+    sys.stdout.flush()
+    os._exit(0)
 
 
 if __name__ == "__main__":
