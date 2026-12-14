@@ -2,7 +2,7 @@
 # ==============================================================================
 # Route 01: Supervised Fine-Tuning (Varlen Sequence Packing) & Best-of-N RFT
 # Usage:
-#   bash tracks/01_sft_and_rft/run.sh [sft|rft|cot_distill] [--dry-run|--smoke|--launch]
+#   bash tracks/01_sft_and_rft/run.sh [sft|rft|cot_distill] [--dry-run|--smoke|--live|--launch]
 # ==============================================================================
 set -euo pipefail
 
@@ -90,6 +90,22 @@ EOF
     trainer.default_local_dir=${OUTPUT_DIR}
 EOF
   exit 0
+fi
+
+if [[ "${ACTION}" == "--live" ]]; then
+  DATA_FILE="${REPO_ROOT}/data/sft_math_1500.jsonl"
+  if [[ ! -f "${DATA_FILE}" ]]; then
+    python3 "${REPO_ROOT}/tracks/01_sft_and_rft/prepare_sft_data.py" --out "${DATA_FILE}"
+  fi
+  LIVE_MODEL="${MODEL}"
+  if [[ -d "/scratch/${USER}/models/$(basename "${MODEL}")" ]]; then
+    LIVE_MODEL="/scratch/${USER}/models/$(basename "${MODEL}")"
+  fi
+  exec python3 "${REPO_ROOT}/tracks/01_sft_and_rft/train_sft_live.py" \
+    --model "${LIVE_MODEL}" \
+    --data-jsonl "${DATA_FILE}" \
+    --steps "${STEPS:-150}" \
+    --eval-every "${EVAL_EVERY:-25}"
 fi
 
 if [[ "${ACTION}" == "--launch" ]]; then
